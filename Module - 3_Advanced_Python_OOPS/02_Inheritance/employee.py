@@ -1,4 +1,3 @@
-from developer import Developer
 class Employee:
     company_name = "ABC Technologies"
 
@@ -14,5 +13,3 @@ class Employee:
 employee1 = Employee("employee1",10000)
 employee2 = Employee("employee2",20000)
 employee1.display_details()
-developer1 = Developer("developer1",50000)
-developer1.display_details()
