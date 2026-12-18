@@ -287,6 +287,28 @@ for price in price_list:
     if price > average_price:
         product_cost += 1
 print(product_cost)
+#===========================Duplicate Customer Cleaner==========================================
+# a.Use names = ["Aman", "Priya", "Aman", "Rahul", "Priya", "Neha"].
+# b.Create an empty unique_names list.
+# c.Loop through names and append a name only when it is not already in unique_names.
+# d.Print the cleaned list and number of unique customers.
+# e.Do not use set() for this question.
+
+
+
+
+
+
+#=====================15.Sentence Word Analyzer================================
+#A text tool receives one sentence and turns it into a list of words for analysis.
+# Your program must:
+# a.Take a sentence from the user and convert it into a word list using split().
+# b.Print the word list and total number of words.
+# c.Loop through the list and find the longest word manually.
+# d.Count how many words have more than 5 characters.
+# e.Sort the words alphabetically and print the final list
+
+
 
 
 
