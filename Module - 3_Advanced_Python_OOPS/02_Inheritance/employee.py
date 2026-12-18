@@ -10,6 +10,9 @@ class Employee:
         print("Salary:",self.salary)
         print("company_name:",self.company_name)
 
+    def work(self):
+        print("Employee is working")
+
 employee1 = Employee("employee1",10000)
 employee2 = Employee("employee2",20000)
 employee1.display_details()
