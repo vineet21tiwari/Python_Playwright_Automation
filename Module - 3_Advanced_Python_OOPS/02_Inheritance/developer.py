@@ -8,6 +8,10 @@ class Developer(Employee):
     def write_code(self):
         print(self.name, "  is writing code in ", self.programming_language)
 
+    def work(self):
+        super().work()
+        print("Developer is working")
+
 
 
 developer1 = Developer("John",80000,"Java")
@@ -17,3 +21,4 @@ developer1.display_details()
 developer1.write_code()
 developer2.display_details()
 developer2.write_code()
+developer2.work()
