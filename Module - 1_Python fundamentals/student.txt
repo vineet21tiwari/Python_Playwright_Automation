@@ -1,0 +1,10 @@
+Aman,85,Python
+Rahul,72,Playwright
+Priya,91,Python
+Neha,67,Java
+Karan,78,Playwright
+Rohit,88,Python
+Sneha,74,Java
+Vivek,69,Playwright
+Anjali,95,Python
+Arjun,81,Java
