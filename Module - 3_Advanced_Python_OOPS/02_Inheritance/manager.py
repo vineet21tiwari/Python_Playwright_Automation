@@ -8,6 +8,8 @@ class Manager(Employee):
     def handle_department(self):
         print(self.name,"is handling:", self.department,"and works with",self.employee_id)
 
+    def work(self):
+        print("Manager is working")
 
 
 manager_1 = Manager("Robert",50000,"IT",1001)
@@ -20,3 +22,5 @@ manager_2.display_details()
 manager_2.handle_department()
 manager_3.display_details()
 manager_3.handle_department()
+
+manager_3.work()
