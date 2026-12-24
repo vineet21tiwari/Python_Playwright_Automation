@@ -7,5 +7,6 @@ class BankAccount:
 
     def withdraw(self, amount):
         pass
+
     def get_balance(self):
         return self.__balance
