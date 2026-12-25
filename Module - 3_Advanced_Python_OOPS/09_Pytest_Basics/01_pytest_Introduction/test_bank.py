@@ -17,15 +17,15 @@ def test_insufficient_balance():
 
 
 
-def test_valid_pin():
+# def test_valid_pin():
 
 
 
 
-def test_invalid_pin():
+# def test_invalid_pin():
 
 
 
 
-def test_check_balance():
+ # def test_check_balance():
 
